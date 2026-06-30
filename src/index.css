@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+
+:root {
+  --custom-brown: #5C4033;       /* Dark Cedar Brown for text & active box */
+  --custom-brown-hover: #7B5A45; /* Slightly lighter for hover */
+  --custom-cream: #F5E5B1;       /* Navbar background */
+  --color-xanthus: #EEFF00;
+  --color-burgundy: #800020;
+}
+
+.bg-burgundy {
+  background-color: var(--color-burgundy);
+}
+
+.text-burgundy {
+  color: var(--color-burgundy);
+}
+
+.bg-xanthus {
+  background-color: var(--color-xanthus);
+}
+
+.text-xanthus {
+  color: var(--color-xanthus);
+}
+
+.btn-xanthus {
+  @apply px-4 py-2 rounded-md font-medium transition-colors duration-300;
+  background-color: var(--color-xanthus);
+  color: var(--color-burgundy);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* subtle shadow */
+}
+
+.btn-xanthus:hover {
+  background-color: var(--color-burgundy);
+  color: var(--color-xanthus);
+  transform: translateY(-2px); /* slight lift effect */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); /* deeper shadow on hover */
+}
+
+.bg-fresh-cabbage {
+  background-color: #7ED957; /* Fresh Cabbage */
+}
+
+.text-hot-chocolate {
+  color: #3B1F0B; /* Hot Chocolate */
+}
+
+
+.text-custom-brown {
+  color: var(--custom-brown);
+}
+
+.bg-custom-cream {
+  background-color: var(--custom-cream);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } /* Half because of duplicated items */
+}
+
+.animate-scroll {
+  animation: scroll 20s linear infinite;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused; /* Pause on hover */
+}

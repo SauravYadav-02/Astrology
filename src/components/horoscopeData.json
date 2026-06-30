@@ -1,0 +1,98 @@
+[
+  {
+    "id": "aries",
+    "name": "Aries",
+    "symbol": "♈",
+    "dates": "March 21 - April 19",
+    "element": "Fire",
+    "description": "Aries are bold, ambitious, and enthusiastic. They love challenges and leading new projects."
+  },
+  {
+    "id": "taurus",
+    "name": "Taurus",
+    "symbol": "♉",
+    "dates": "April 20 - May 20",
+    "element": "Earth",
+    "description": "Taurus are reliable, patient, and devoted. They enjoy comfort and stability."
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "symbol": "♊",
+    "dates": "May 21 - June 20",
+    "element": "Air",
+    "description": "Gemini are curious, adaptable, and outgoing. They love communication and variety."
+  },
+  {
+    "id": "cancer",
+    "name": "Cancer",
+    "symbol": "♋",
+    "dates": "June 21 - July 22",
+    "element": "Water",
+    "description": "Cancer are intuitive, compassionate, and protective. They value home and family."
+  },
+  {
+    "id": "leo",
+    "name": "Leo",
+    "symbol": "♌",
+    "dates": "July 23 - August 22",
+    "element": "Fire",
+    "description": "Leo are confident, ambitious, and charismatic. They enjoy being in the spotlight and inspiring others."
+  },
+  {
+    "id": "virgo",
+    "name": "Virgo",
+    "symbol": "♍",
+    "dates": "August 23 - September 22",
+    "element": "Earth",
+    "description": "Virgo are analytical, practical, and detail-oriented. They love helping others and improving situations."
+  },
+  {
+    "id": "libra",
+    "name": "Libra",
+    "symbol": "♎",
+    "dates": "September 23 - October 22",
+    "element": "Air",
+    "description": "Libra are diplomatic, charming, and fair-minded. They seek harmony in relationships and surroundings."
+  },
+  {
+    "id": "scorpio",
+    "name": "Scorpio",
+    "symbol": "♏",
+    "dates": "October 23 - November 21",
+    "element": "Water",
+    "description": "Scorpio are passionate, resourceful, and determined. They have strong intuition and deep emotions."
+  },
+  {
+    "id": "sagittarius",
+    "name": "Sagittarius",
+    "symbol": "♐",
+    "dates": "November 22 - December 21",
+    "element": "Fire",
+    "description": "Sagittarius are adventurous, optimistic, and independent. They love exploring new ideas and places."
+  },
+  {
+    "id": "capricorn",
+    "name": "Capricorn",
+    "symbol": "♑",
+    "dates": "December 22 - January 19",
+    "element": "Earth",
+    "description": "Capricorn are disciplined, responsible, and ambitious. They value hard work and long-term goals."
+  },
+  {
+    "id": "aquarius",
+    "name": "Aquarius",
+    "symbol": "♒",
+    "dates": "January 20 - February 18",
+    "element": "Air",
+    "description": "Aquarius are innovative, intellectual, and humanitarian. They think outside the box and value freedom."
+  },
+  {
+    "id": "pisces",
+    "name": "Pisces",
+    "symbol": "♓",
+    "dates": "February 19 - March 20",
+    "element": "Water",
+    "description": "Pisces are compassionate, artistic, and intuitive. They are empathetic and often have a strong connection to emotions."
+  }
+]
